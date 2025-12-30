@@ -1,0 +1,5 @@
+{
+  "name": "Mnemosyne: 操作系统内存模拟",
+  "description": "一个兼具艺术感与严谨性的操作系统分页内存管理模拟器，对比 FIFO 与 LRU 算法。",
+  "requestFramePermissions": []
+}
